@@ -16,7 +16,7 @@ A clean, dark-mode two-player Tic-Tac-Toe game built with vanilla HTML, CSS, and
 
 \- \*\*One-Click Reset:\*\* Clear the board and start a new match anytime.
 
-
+[click to view](https://minshida-latheef.github.io/tic-tac-toe-game/)
 
 \## Getting Started
 
